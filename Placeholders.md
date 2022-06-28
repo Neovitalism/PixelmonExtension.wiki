@@ -65,18 +65,18 @@
 | `%pixelmon_party_[1-6]_iv_spatk%` | The special attack IV of the pokemon. | |
 | `%pixelmon_party_[1-6]_iv_spdef%` | The special defense IV of the pokemon. | |
 | `%pixelmon_party_[1-6]_iv_speed%` | The speed IV of the pokemon. | |
-| `%pixelmon_party_[1-6]_iv_total%' | The total amount of IVs the pokemon has. | |
-| `%pixelmon_party_[1-6]_iv_total_percent%' | The percent of total IVs the pokemon has out of 186 in 0.00 format. | |
-| `%pixelmon_party_[1-6]_iv_total_percent_int%' | The percent of total IVs the pokemon has out of 186 as an integer. | |
+| `%pixelmon_party_[1-6]_iv_total%` | The total amount of IVs the pokemon has. | |
+| `%pixelmon_party_[1-6]_iv_total_percent%` | The percent of total IVs the pokemon has out of 186 in 0.00 format. | |
+| `%pixelmon_party_[1-6]_iv_total_percent_int%` | The percent of total IVs the pokemon has out of 186 as an integer. | |
 | `%pixelmon_party_[1-6]_ev_hp%` | The HP EV of the pokemon. | |
 | `%pixelmon_party_[1-6]_ev_atk%` | The attack EV of the pokemon. | |
 | `%pixelmon_party_[1-6]_ev_def%` | The defense EV of the pokemon. | |
 | `%pixelmon_party_[1-6]_ev_spatk%` | The special attack EV of the pokemon. | |
 | `%pixelmon_party_[1-6]_ev_spdef%` | The special defense EV of the pokemon. | |
 | `%pixelmon_party_[1-6]_ev_speed%` | The speed EV of the pokemon. | |
-| `%pixelmon_party_[1-6]_ev_total%' | The total amount of EVs the pokemon has. | |
-| `%pixelmon_party_[1-6]_ev_total_percent%' | The percent of total EVs the pokemon has out of 510 in 0.00 format. | |
-| `%pixelmon_party_[1-6]_ev_total_percent_int%' | The percent of total EVs the pokemon has out of 510 as an integer. | |
+| `%pixelmon_party_[1-6]_ev_total%` | The total amount of EVs the pokemon has. | |
+| `%pixelmon_party_[1-6]_ev_total_percent%` | The percent of total EVs the pokemon has out of 510 in 0.00 format. | |
+| `%pixelmon_party_[1-6]_ev_total_percent_int%` | The percent of total EVs the pokemon has out of 510 as an integer. | |
 | `%pixelmon_party_[1-6]_moves%` | All moves the pokemon has as a list. | See <Lists> for more information on lists. |
 | `%pixelmon_party_[1-6]_moves_unlocalized%` | All moves the pokemon has as a list. Removes all spaces from move names. | See <Lists> for more information on lists. |
 | `%pixelmon_party_[1-6]_move_[1-4]%` | The move in the specified slot. | Returns "None" if the slot has no move. |

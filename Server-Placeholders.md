@@ -1,4 +1,3 @@
-# Server Placeholders:
 
 | Placeholder | Returns: | Notes: |
 | --- | --- | --- |

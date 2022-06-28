@@ -1,6 +1,7 @@
 **All placeholders can be found below.**
 
 Brackets ([ ]) on this wiki are non optional, but can mean different things. The brackets themselves do not actually go into the placeholders.
+
 Brackets with one word in them indicate the word as a key. You may put anything that fits that key's description.
 Brackets with options separated by a comma are literal. Use one of the given options.
 Brackets with options separated by a backslash (/) indicate multiple keys. You may put anything that fits ONE of the key's descriptions.

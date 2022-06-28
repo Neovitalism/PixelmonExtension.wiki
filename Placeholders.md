@@ -1,6 +1,6 @@
 **All placeholders can be found below.**
 
-# Server Placeholders
+# Server
 
 | Placeholder | Returns: | Notes: |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | `%pixelmon_next_legend_minutes_rounded%` | The next time a legendary will attempt to spawn in minutes. | No extra formatting. |
 | `%pixelmon_next_legend_seconds%` | The next time a legendary will attempt to spawn in seconds. | No extra formatting. |
 
-# Trainer Placeholders
+# Trainer
 
 | Placeholder | Returns: | Notes: |
 | --- | --- | --- |
@@ -43,9 +43,50 @@
 | `%pixelmon_trainer_dex_percent_seen_gen_[1-8]_rounded%` | The percent of the specified generation's dex the player has seen in 0.00 format. | |
 | `%pixelmon_trainer_dex_percent_seen_gen_[1-8]_int%` | The percent of the specified generation's dex the player has seen as an integer. | |
 
-# Party Placeholders
+# Party
 
 | Placeholder | Returns: | Notes: |
 | --- | --- | --- |
-| `%pixelmon_party_[1-6]_nickname%` | Nickname of the specified pokemon. | If no nickname, returns the species name. |
-
+| `%pixelmon_party_[1-6]_nickname%` | Nickname of the pokemon. | If no nickname, returns the species name. |
+| `%pixelmon_party_[1-6]_nickname_formatted%` | Nickname of the pokemon. | If no nickname, returns the species name formatted with the form name. |
+| `%pixelmon_party_[1-6]_level%` | The pokemon's current level. | |
+| `%pixelmon_party_[1-6]_exp%` | Current amount of experience that the pokemon has. | |
+| `%pixelmon_party_[1-6]_exp_to_level%` | Amount of experience needed to reach the next level. | |
+| `%pixelmon_party_[1-6]_hp%` | The current amount of health that the pokemon has. | |
+| `%pixelmon_party_[1-6]_maxhp%` | The maximum amount of health that the pokemon can currently have. | |
+| `%pixelmon_party_[1-6]_atk%` | The current attack stat of the pokemon. | |
+| `%pixelmon_party_[1-6]_def%` | The current defense stat of the pokemon. | |
+| `%pixelmon_party_[1-6]_spatk%` | The current special attack stat of the pokemon. | |
+| `%pixelmon_party_[1-6]_spdef%` | The current special defense stat of the pokemon. | |
+| `%pixelmon_party_[1-6]_speed%` | The current speed stat of the pokemon. | |
+| `%pixelmon_party_[1-6]_iv_hp%` | The HP IV of the pokemon. | |
+| `%pixelmon_party_[1-6]_iv_atk%` | The attack IV of the pokemon. | |
+| `%pixelmon_party_[1-6]_iv_def%` | The defense IV of the pokemon. | |
+| `%pixelmon_party_[1-6]_iv_spatk%` | The special attack IV of the pokemon. | |
+| `%pixelmon_party_[1-6]_iv_spdef%` | The special defense IV of the pokemon. | |
+| `%pixelmon_party_[1-6]_iv_speed%` | The speed IV of the pokemon. | |
+| `%pixelmon_party_[1-6]_iv_total%' | The total amount of IVs the pokemon has. | |
+| `%pixelmon_party_[1-6]_iv_total_percent%' | The percent of total IVs the pokemon has out of 186 in 0.00 format. | |
+| `%pixelmon_party_[1-6]_iv_total_percent_int%' | The percent of total IVs the pokemon has out of 186 as an integer. | |
+| `%pixelmon_party_[1-6]_ev_hp%` | The HP EV of the pokemon. | |
+| `%pixelmon_party_[1-6]_ev_atk%` | The attack EV of the pokemon. | |
+| `%pixelmon_party_[1-6]_ev_def%` | The defense EV of the pokemon. | |
+| `%pixelmon_party_[1-6]_ev_spatk%` | The special attack EV of the pokemon. | |
+| `%pixelmon_party_[1-6]_ev_spdef%` | The special defense EV of the pokemon. | |
+| `%pixelmon_party_[1-6]_ev_speed%` | The speed EV of the pokemon. | |
+| `%pixelmon_party_[1-6]_ev_total%' | The total amount of EVs the pokemon has. | |
+| `%pixelmon_party_[1-6]_ev_total_percent%' | The percent of total EVs the pokemon has out of 510 in 0.00 format. | |
+| `%pixelmon_party_[1-6]_ev_total_percent_int%' | The percent of total EVs the pokemon has out of 510 as an integer. | |
+| `%pixelmon_party_[1-6]_moves%` | All moves the pokemon has as a list. | See <Lists> for more information on lists. |
+| `%pixelmon_party_[1-6]_moves_unlocalized%` | All moves the pokemon has as a list. Removes all spaces from move names. | See <Lists> for more information on lists. |
+| `%pixelmon_party_[1-6]_move_[1-4]%` | The move in the specified slot. | Returns "None" if the slot has no move. |
+| `%pixelmon_party_[1-6]_move_[1-4]_unlocalized%` | The move in the specified slot without spaces. | Returns "None" if the slot has no move. |
+| `%pixelmon_party_[1-6]_friendship%` | The friendship value of the pokemon. | |
+| `%pixelmon_party_[1-6]_ability%` | The ability of the pokemon. | |
+| `%pixelmon_party_[1-6]_ability_unlocalized%` | The ability of the pokemon without spaces. | |
+| `%pixelmon_party_[1-6]_gender%` | The gender of the pokemon. | |
+| `%pixelmon_party_[1-6]_ball%` | The pokeball the pokemon was caught in. | |
+| `%pixelmon_party_[1-6]_ball_unlocalized%` | The pokeball the pokemon was caught in without spaces. | |
+| `%pixelmon_party_[1-6]_nature%` | The acting nature of the pokemon. | If the pokemon has been minted, it will display that nature. |
+| `%pixelmon_party_[1-6]_nature_base%` | The base nature of the pokemon before mints. | |
+| `%pixelmon_party_[1-6]_nature_mint%` | The mint nature of the pokemon. | Returns "None" if there is not one. |

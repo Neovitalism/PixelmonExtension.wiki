@@ -1,12 +1,12 @@
 **All placeholders can be found below.**
 
-Brackets ([]) on this wiki are non optional, but can mean different things. The brackets themselves do not actually go into the placeholders.
+Brackets ([ ]) on this wiki are non optional, but can mean different things. The brackets themselves do not actually go into the placeholders.
 Brackets with one word in them indicate the word as a key. You may put anything that fits that key's description.
-Brackets with options separated by a comma are literal. Use one of those options.
+Brackets with options separated by a comma are literal. Use one of the given options.
 Brackets with options separated by a backslash (/) indicate multiple keys. You may put anything that fits ONE of the key's descriptions.
 Brackets with numbers separated by a dash mean you may choose any number within that range.
 
-<:formName> in some placeholders is optional. In order to use this, add a form name after a colon. Example: `%pixelmon_pokedex_zigzagoon:galarian_type%` would return "Dark, Normal".
+"<:formName>" in some placeholders is optional. In order to use this, add a form name after a colon. Example: `%pixelmon_pokedex_zigzagoon:galarian_type%` would return "Dark, Normal".
 
 # Server
 
@@ -97,4 +97,26 @@ Brackets with numbers separated by a dash mean you may choose any number within 
 | `%pixelmon_party_[1-6]_ball_unlocalized%` | The pokeball the pokemon was caught in without spaces. | |
 | `%pixelmon_party_[1-6]_nature%` | The acting nature of the pokemon. | If the pokemon has been minted, it will display that nature. |
 | `%pixelmon_party_[1-6]_nature_base%` | The base nature of the pokemon before mints. | |
+| `%pixelmon_party_[1-6]_nature_minted%` | Returns "true" if the pokemon has been minted. | Otherwise, returns "false". |
 | `%pixelmon_party_[1-6]_nature_mint%` | The mint nature of the pokemon. | Returns "None" if there is not one. |
+| `%pixelmon_party_[1-6]_form%` | The localized name of the form of the pokemon. | |
+| `%pixelmon_party_[1-6]_form_unlocalized%` | The internal form name of the pokemon. | |
+| `%pixelmon_party_[1-6]_palette%` | The localized name of the palette of the pokemon. | |
+| `%pixelmon_party_[1-6]_palette_unlocalized%` | The internal name of the palette of the pokemon. | |
+| `%pixelmon_party_[1-6]_growth%` | The growth of the pokemon. | |
+| `%pixelmon_party_[1-6]_hiddenpower%` | The hidden power type of the pokemon. | |
+| `%pixelmon_party_[1-6]_shiny%` | Returns "true" if the pokemon is shiny. | Otherwise, returns "false". |
+| `%pixelmon_party_[1-6]_unbreedable%` | Returns "true" if the pokemon has the unbreedable flag. | Otherwise, returns "false". |
+| `%pixelmon_party_[1-6]_untradeable%` | Returns "true" if the pokemon has the untradeable flag. | Otherwise, returns "false". |
+| `%pixelmon_party_[1-6]_OT%` | The OT of the pokemon. | |
+| `%pixelmon_party_[1-6]_OT_UUID%` | The OT of the pokemon's UUID. | |
+| `%pixelmon_party_[1-6]_OT_check%` | Returns "true" if the player parsing the placeholder is the OT of the pokemon. | Otherwise, returns "false". |
+| `%pixelmon_party_[1-6]_egg%` | Returns "true" if the pokemon is an egg. | Otherwise, returns "false". |
+| `%pixelmon_party_[1-6]_egg_steps_taken%` | The amount of steps taken towards the egg. | If the pokemon is not an egg, returns "This pokemon is not an egg." |
+| `%pixelmon_party_[1-6]_egg_steps_left%` | The amount of steps needed left to hatch the egg. | If the pokemon is not an egg, returns "This pokemon is not an egg." |
+| `%pixelmon_party_[1-6]_mew_clones%` | The amount of times the specified mew has been cloned. | Returns "Invalid Pokemon." if the pokemon is not a Mew. |
+| `%pixelmon_party_[1-6]_mew_clones_left%` | The amount of times the specified mew can still be cloned. | Returns "Invalid Pokemon." if the pokemon is not a Mew. |
+| `%pixelmon_party_[1-6]_laketrio_rubies%` | The amount of times the specified Lake Guardian has had a ruby taken from it. | Returns "Invalid Pokemon." if the pokemon is not one of the Lake Guardians. |
+| `%pixelmon_party_[1-6]_laketrio_rubies_left%` | The amount of rubies the specified Lake Guardian can still produce. | Returns "Invalid Pokemon." if the pokemon is not one of the Lake Guardians. |
+| `%pixelmon_party_[1-6]_meltan_ores%` | The amount of ores you've smelted with the specified Meltan in your party. | Returns "Invalid Pokemon." if the pokemon is not a Meltan. |
+| `%pixelmon_party_[1-6]_meltan_ores_left%` | The amount of ores that you still need to smelt to evolve the specified Meltan. | Returns "Invalid Pokemon." if the pokemon is not a Meltan. |

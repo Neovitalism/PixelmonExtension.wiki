@@ -88,8 +88,8 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 | `%pixelmon_party_[1-6]_ev_total%` | The total amount of EVs the pokemon has. | |
 | `%pixelmon_party_[1-6]_ev_total_percent%` | The percent of total EVs the pokemon has out of 510 in 0.00 format. | |
 | `%pixelmon_party_[1-6]_ev_total_percent_int%` | The percent of total EVs the pokemon has out of 510 as an integer. | |
-| `%pixelmon_party_[1-6]_moves%` | All moves the pokemon has as a list. | See <Lists> for more information on lists. |
-| `%pixelmon_party_[1-6]_moves_unlocalized%` | All moves the pokemon has as a list. Removes all spaces from move names. | See <Lists> for more information on lists. |
+| `%pixelmon_party_[1-6]_moves%` | All moves the pokemon has as a list. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
+| `%pixelmon_party_[1-6]_moves_unlocalized%` | All moves the pokemon has as a list. Removes all spaces from move names. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
 | `%pixelmon_party_[1-6]_move_[1-4]%` | The move in the specified slot. | Returns "None" if the slot has no move. |
 | `%pixelmon_party_[1-6]_move_[1-4]_unlocalized%` | The move in the specified slot without spaces. | Returns "None" if the slot has no move. |
 | `%pixelmon_party_[1-6]_friendship%` | The friendship value of the pokemon. | |
@@ -142,8 +142,8 @@ In this category, "species" refers to the pokemon without the form, and "pokemon
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_spdef%` | The special defense base stat of the pokemon. | |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_speed%` | The speed base stat of the pokemon. | |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_total%` | The base stat total of the pokemon. | |
-| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_abilities%` | A list of the pokemon's abilities. | See <Lists> for more information on lists. |
-| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_abilities_unlocalized%` | A list of the pokemon's abilities, but the abilities do not have spaces. | See <Lists> for more information on lists. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_abilities%` | A list of the pokemon's abilities. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_abilities_unlocalized%` | A list of the pokemon's abilities, but the abilities do not have spaces. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ability_[1,2,HA]%` | The pokemon's ability in the specified slot. | Returns "None" if the pokemon does not have an ability in the specified slot. |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ability_[1,2,HA]_unlocalized%` | The pokemon's ability in the specified slot, without spaces. | Returns "None" if the pokemon does not have an ability in the specified slot. |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isLegend%` | Returns "true" if the species is legendary. | Otherwise, returns "false". All mythical pokemon are legendaries. |
@@ -152,7 +152,7 @@ In this category, "species" refers to the pokemon without the form, and "pokemon
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isLegendOrUB%` | Returns "true" if the species is legendary, mythical, or an Ultra Beast. | Otherwise, returns "false". |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_egg_group%` | The egg group of the pokemon. | |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_egg_steps_max%` | The full amount of steps the pokemon as an egg would require. | |
-| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type%` | A list of the pokemon's types. | See <Lists> for more information on lists. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type%` | A list of the pokemon's types. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type_[1,2]%` | The specified type of the pokemon. | If the pokemon is monotype, type_2 will return "None". |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type_isMono%` | Returns "true" if the pokemon is monotype. | Otherwise, returns "false". |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type_has_[type]%` | Returns "true" if the pokemon has the specified type. | Otherwise, returns "false". |

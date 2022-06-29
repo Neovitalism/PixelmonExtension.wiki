@@ -9,7 +9,7 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 * Brackets with options separated by a backslash (/) indicate multiple keys. You may put anything that fits ONE of the key's descriptions.
 * Brackets with numbers separated by a dash mean you may choose any number within that range.
 
-"<:formName>" in some placeholders is optional. In order to use this, add a form name after a colon. Example: `%pixelmon_pokedex_zigzagoon:galarian_type%` would return "Dark, Normal".
+`<:formName>` in some placeholders is optional. In order to use this, add a form name after a colon. Example: `%pixelmon_pokedex_zigzagoon:galarian_type%` would return "Dark, Normal".
 
 # Server
 
@@ -123,3 +123,47 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 | `%pixelmon_party_[1-6]_laketrio_rubies_left%` | The amount of rubies the specified Lake Guardian can still produce. | Returns "Invalid Pokemon." if the pokemon is not one of the Lake Guardians. |
 | `%pixelmon_party_[1-6]_meltan_ores%` | The amount of ores you've smelted with the specified Meltan in your party. | Returns "Invalid Pokemon." if the pokemon is not a Meltan. |
 | `%pixelmon_party_[1-6]_meltan_ores_left%` | The amount of ores that you still need to smelt to evolve the specified Meltan. | Returns "Invalid Pokemon." if the pokemon is not a Meltan. |
+
+# Pokedex
+For all placeholders in this category, you can replace the `pokedex_[pokemonName/dexNumber]<:formName>` with `party_[1-6]` and it will function the same.
+
+In this category, "species" refers to the pokemon without the form, and "pokemon" refers to it with the form.
+
+| Placeholder | Returns: | Notes: |
+| --- | --- | --- |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_name%` | The species name of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_name_formatted%` | The species name of the pokemon, formatted with the form name if applicable. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_dex_number%` | The national dex number of the species. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_gen%` | The generation the species comes from. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_hp%` | The HP base stat of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_atk%` | The attack base stat of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_def%` | The defense base stat of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_spatk%` | The special attack base stat of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_spdef%` | The special defense base stat of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_speed%` | The speed base stat of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_basestat_total%` | The base stat total of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_abilities%` | A list of the pokemon's abilities. | See <Lists> for more information on lists. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_abilities_unlocalized%` | A list of the pokemon's abilities, but the abilities do not have spaces. | See <Lists> for more information on lists. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ability_[1,2,HA]%` | The pokemon's ability in the specified slot. | Returns "None" if the pokemon does not have an ability in the specified slot. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ability_[1,2,HA]_unlocalized%` | The pokemon's ability in the specified slot, without spaces. | Returns "None" if the pokemon does not have an ability in the specified slot. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isLegend%` | Returns "true" if the species is legendary. | Otherwise, returns "false". All mythical pokemon are legendaries. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isMythical%` | Returns "true" if the species is mythical. | Otherwise, returns "false". |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isUB%` | Returns "true" if the species is an Ultra Beast. | Otherwise, returns "false". |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isLegendOrUB%` | Returns "true" if the species is legendary, mythical, or an Ultra Beast. | Otherwise, returns "false". |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_egg_group%` | The egg group of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_egg_steps_max%` | The full amount of steps the pokemon as an egg would require. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type%` | A list of the pokemon's types. | See <Lists> for more information on lists. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type_[1,2]%` | The specified type of the pokemon. | If the pokemon is monotype, type_2 will return "None". |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type_isMono%` | Returns "true" if the pokemon is monotype. | Otherwise, returns "false". |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type_has_[type]%` | Returns "true" if the pokemon has the specified type. | Otherwise, returns "false". |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_catch_rate%` | The catch rate of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ev_yield%` | The total amount of EVs the pokemon yields. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ev_yield_hp%` | The amount of HP EVs the pokemon yields. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ev_yield_atk%` | The amount of attack EVs the pokemon yields. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ev_yield_def%` | The amount of defense EVs the pokemon yields. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ev_yield_spatk%` | The amount of special attack EVs the pokemon yields. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ev_yield_spdef%` | The amount of special defense EVs the pokemon yields. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_ev_yield_speed%` | The amount of speed EVs the pokemon yields. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_mew_clones_max%` | The total amount of clones a mew could possibly make. | Returns "Invalid Pokemon." if the species is not Mew. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_laketrio_rubies_max%` | The total amount of rubies a Lake Guardian can produce. | Returns "Invalid Pokemon." if the species is not a Lake Guardian. |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_meltan_ores_max%` | The total amount of ores to smelt in order to evolve a Meltan. | Returns "Invalid Pokemon." if the species is not Meltan. |

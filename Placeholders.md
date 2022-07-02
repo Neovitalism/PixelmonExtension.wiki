@@ -123,6 +123,7 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 | `%pixelmon_party_[1-6]_laketrio_rubies_left%` | The amount of rubies the specified Lake Guardian can still produce. | Returns "Invalid Pokemon." if the pokemon is not one of the Lake Guardians. |
 | `%pixelmon_party_[1-6]_meltan_ores%` | The amount of ores you've smelted with the specified Meltan in your party. | Returns "Invalid Pokemon." if the pokemon is not a Meltan. |
 | `%pixelmon_party_[1-6]_meltan_ores_left%` | The amount of ores that you still need to smelt to evolve the specified Meltan. | Returns "Invalid Pokemon." if the pokemon is not a Meltan. |
+| `%pixelmon_party_[1-6]_held_item%` | The item the pokemon is holding. | Returns "None" if the pokemon is not holding an item. |
 
 # Pokedex
 For all placeholders in this category, you can replace the `pokedex_[pokemonName/dexNumber]<:formName>` with `party_[1-6]` and it will function the same.

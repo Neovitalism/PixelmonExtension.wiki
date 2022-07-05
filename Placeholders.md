@@ -151,7 +151,7 @@ In this category, "species" refers to the pokemon without the form, and "pokemon
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isMythical%` | Returns "true" if the species is mythical. | Otherwise, returns "false". |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isUB%` | Returns "true" if the species is an Ultra Beast. | Otherwise, returns "false". |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_isLegendOrUB%` | Returns "true" if the species is legendary, mythical, or an Ultra Beast. | Otherwise, returns "false". |
-| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_egg_group%` | The egg group of the pokemon. | |
+| `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_egg_groups%` | A list of egg groups the pokemon has. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_egg_steps_max%` | The full amount of steps the pokemon as an egg would require. | |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type%` | A list of the pokemon's types. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
 | `%pixelmon_pokedex_[pokemonName/dexNumber]<:formName>_type_[1,2]%` | The specified type of the pokemon. | If the pokemon is monotype, type_2 will return "None". |

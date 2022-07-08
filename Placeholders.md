@@ -96,6 +96,7 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 | `%pixelmon_party_[1-6]_ability%` | The ability of the pokemon. | |
 | `%pixelmon_party_[1-6]_ability_unlocalized%` | The ability of the pokemon without spaces. | |
 | `%pixelmon_party_[1-6]_gender%` | The gender of the pokemon. | |
+| `%pixelmon_party_[1-6]_gender_int%` | The gender of the pokemon by integer. | Used for NBT data of sprite images. |
 | `%pixelmon_party_[1-6]_ball%` | The pokeball the pokemon was caught in. | |
 | `%pixelmon_party_[1-6]_ball_unlocalized%` | The pokeball the pokemon was caught in without spaces. | |
 | `%pixelmon_party_[1-6]_nature%` | The acting nature of the pokemon. | If the pokemon has been minted, it will display that nature. |

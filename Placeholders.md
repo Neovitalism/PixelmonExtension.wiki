@@ -106,7 +106,7 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 | `%pixelmon_party_[1-6]_form%` | The localized name of the form of the pokemon. | Returns the parsed lang key of the form. |
 | `%pixelmon_party_[1-6]_form_unlocalized%` | The internal form name of the pokemon. | Returns a blank string if there is no form. |
 | `%pixelmon_party_[1-6]_palette%` | The localized name of the palette of the pokemon. | Returns the parsed lang key of the palette. |
-| `%pixelmon_party_[1-6]_palette_unlocalized%` | The internal name of the palette of the pokemon. | Returns a blank string if there is no palette. |
+| `%pixelmon_party_[1-6]_palette_unlocalized%` | The internal name of the palette of the pokemon. | |
 | `%pixelmon_party_[1-6]_growth%` | The growth of the pokemon. | |
 | `%pixelmon_party_[1-6]_hiddenpower%` | The hidden power type of the pokemon. | |
 | `%pixelmon_party_[1-6]_shiny%` | Returns "true" if the pokemon is shiny. | Otherwise, returns "false". |

@@ -22,6 +22,18 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 | `%pixelmon_next_legend_minutes%` | The next time a legendary will attempt to spawn in MM:SS format. | |
 | `%pixelmon_next_legend_minutes_rounded%` | The next time a legendary will attempt to spawn in minutes. | No extra formatting. |
 | `%pixelmon_next_legend_seconds%` | The next time a legendary will attempt to spawn in seconds. | No extra formatting. |
+| `%pixelmon_last_legend%` | The last time a legendary spawned in HH:MM:SS format. | Returns 00:00:00 if there has not been a legendary spawned since boot. |
+| `%pixelmon_last_legend_minutes%` | The last time a legendary spawned in MM:SS format. | Returns 00:00 if there has not been a legendary spawned since boot. |
+| `%pixelmon_last_legend_minutes_rounded%` | The last time a legendary spawned in minutes. | Returns 0 if there has not been a legendary spawned since boot. |
+| `%pixelmon_last_legend_seconds%` | The last time a legendary spawned in seconds. | Returns 0 if there has not been a legendary spawned since boot. |
+| `%pixelmon_next_megaboss%` | The next time a mega boss will attempt to spawn in HH:MM:SS format. | |
+| `%pixelmon_next_megaboss_minutes%` | The next time a mega boss will attempt to spawn in MM:SS format. | |
+| `%pixelmon_next_megaboss_minutes_rounded%` | The next time a mega boss will attempt to spawn in minutes. | No extra formatting. |
+| `%pixelmon_next_megaboss_seconds%` | The next time a mega boss will attempt to spawn in seconds. | No extra formatting. |
+| `%pixelmon_last_megaboss%` | The last time a mega boss spawned in HH:MM:SS format. | Returns 00:00:00 if there has not been a mega boss spawned since boot. |
+| `%pixelmon_last_megaboss_minutes%` | The last time a mega boss spawned in MM:SS format. | Returns 00:00 if there has not been a mega boss spawned since boot. |
+| `%pixelmon_last_megaboss_minutes_rounded%` | The last time a mega boss spawned in minutes. | Returns 0 if there has not been a mega boss spawned since boot. |
+| `%pixelmon_last_megaboss_seconds%` | The last time a mega boss spawned in seconds. | Returns 0 if there has not been a mega boss spawned since boot. |
 
 # Trainer
 
@@ -95,6 +107,7 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 | `%pixelmon_party_[1-6]_friendship%` | The friendship value of the pokemon. | |
 | `%pixelmon_party_[1-6]_ability%` | The ability of the pokemon. | |
 | `%pixelmon_party_[1-6]_ability_unlocalized%` | The ability of the pokemon without spaces. | |
+| `%pixelmon_party_[1-6]_ability_isHA%` | Returns true if the pokemon has it's hidden ability. | Otherwise, returns false. |
 | `%pixelmon_party_[1-6]_gender%` | The gender of the pokemon. | |
 | `%pixelmon_party_[1-6]_gender_int%` | The gender of the pokemon by integer. | Used for NBT data of sprite images. |
 | `%pixelmon_party_[1-6]_ball%` | The pokeball the pokemon was caught in. | |

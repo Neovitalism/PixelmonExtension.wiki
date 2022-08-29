@@ -39,7 +39,8 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 
 | Placeholder | Returns: | Notes: |
 | --- | --- | --- |
-| `%pixelmon_trainer_balance%` | The player's Pixelmon balance | |
+| `%pixelmon_trainer_balance%` | The player's Pixelmon balance | Formatted with 2 decimal places. |
+| `%pixelmon_trainer_balance_int%` | The player's Pixelmon balance as an integer. | |
 | `%pixelmon_trainer_highest_level%` | The highest level in the player's party. | |
 | `%pixelmon_trainer_lowest_level%` | The lowest level in the player's party. | |
 | `%pixelmon_trainer_average_level%` | The average level of the player's party. | |
@@ -103,6 +104,7 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 | `%pixelmon_party_[1-6]_moves%` | All moves the pokemon has as a list. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
 | `%pixelmon_party_[1-6]_moves_unlocalized%` | All moves the pokemon has as a list. Removes all spaces from move names. | See [Lists](https://github.com/Neovitalism/PixelmonExtension/wiki/Lists) for more information on lists. |
 | `%pixelmon_party_[1-6]_move_[1-4]%` | The move in the specified slot. | Returns "None" if the slot has no move. |
+| `%pixelmon_party_[1-6]_move_count%` | The amount of moves the pokemon has. | |
 | `%pixelmon_party_[1-6]_move_[1-4]_unlocalized%` | The move in the specified slot without spaces. | Returns "None" if the slot has no move. |
 | `%pixelmon_party_[1-6]_friendship%` | The friendship value of the pokemon. | |
 | `%pixelmon_party_[1-6]_ability%` | The ability of the pokemon. | |

@@ -71,6 +71,7 @@ Brackets ([ ]) on this wiki are non optional, but can mean different things. The
 
 | Placeholder | Returns: | Notes: |
 | --- | --- | --- |
+| `%pixelmon_party_has_[pokemonName/dexNumber]<:formName><:paletteName>%` | Returns true if the target's party includes the specified pokemon. | Otherwise, returns false. |
 | `%pixelmon_party_[1-6]_nickname%` | Nickname of the pokemon. | If no nickname, returns the species name. |
 | `%pixelmon_party_[1-6]_nickname_formatted%` | Nickname of the pokemon. | If no nickname, returns the species name formatted with the form name. |
 | `%pixelmon_party_[1-6]_level%` | The pokemon's current level. | |
